@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Nishant 👋
+# Hi, I'm Nishant 
 
 ### I build things that think — agents, apps and the odd piece of hardware.
 
@@ -19,6 +19,7 @@
 ### [Donna](https://github.com/nishantparwani/donna)
 An autonomous calendar agent named after Donna Paulsen from *Suits*. Tell her "CVT 2h tomorrow" and she finds the
 **best** slot for your energy, plans whole days around classes, and shows every change with a Keep / Undo button.
+Like Donna Paulsen- Suits
 
 <a href="https://github.com/nishantparwani/donna"><img src="https://raw.githubusercontent.com/nishantparwani/donna/main/docs/screenshots/today.png"></a>
 
